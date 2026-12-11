@@ -1,34 +1,12 @@
 # Waymo Open Dataset Challenges
 
 This repository contains separate solutions and development environments for Waymo Open Dataset perception and motion challenges.
-
 A modular pipeline for developing, training, evaluating, and generating submission across Waymo Open Dataset Challenges
-
-Each challenge is isolated in its own directory and includes its own:
-
-- README
-- Docker environment
-- Dependencies
-- Source code
-- Tests
-- Data preparation instructions
-- Training and evaluation workflow
-- Submission-generation workflow
 
 ## Getting started
 
 ### 1. Clone the repository
 
-Clone this repository using GitHub Desktop or Git.
-
-#### GitHub Desktop
-
-1. Open GitHub Desktop.
-2. Select **File → Clone Repository**.
-3. Select this repository.
-4. Choose a local path.
-5. Click **Clone**.
-6. Open the cloned repository in Visual Studio Code.
 
 #### Command line
 
@@ -54,35 +32,28 @@ Do not create one shared Python virtual environment at the repository root. Each
 ## Challenges
 
 Each challenge is treated as an independent project.
+For this reason, setup and execution commands belong in the challenge-specific README rather than the root README.
 
 ### Perception challenges
 
-| Challenge | Directory | Status |
+| Year Introduced | Challenge | Status |
 |---|---|---|
-| 2D Detection | [perception/2d_detection](perception/2d_detection/README.md) | Environment configured |
+| 2020 | [2D Detection](perception/challenges/detection_2d/README.md) | Environment configured |
+| 2020 | [2D Tracking](perception/challenges/tracking_2d/README.md) | Not started |
+| 2020 | [3D Detection](perception/challenges/detection_3d/README.md) | Not started |
+| 2020 | [3D Tracking](perception/challenges/tracking_3d/README.md) | Not started |
+| 2020 | [Domain Adaptation](perception/challenges/domain_adaptation/README.md) | Not started |
+| 2021 | [Real-time 2D Detection](perception/challenges/detection_2d_real_time/README.md) | Not started |
+| 2021 | [Real-time 3D Detection](perception/challenges/detection_3d_real_time/README.md) | Not started |
+| 2022 | [3D Camera-Only Detection](perception/challenges/detection_3d_camera_only/README.md) | Not started |
+| 2022 | [3D Semantic Segmentation](perception/challenges/segmentation_3d_semantic/README.md) | Not started |
+| 2022 | [Occupancy and Flow Prediction](perception/challenges/occupancy_flow_prediction/README.md) | Not started |
+| 2023 | [2D Video Panoptic Segmentation](perception/challenges/segmentation_2d_video_panoptic/README.md) | Not started |
+| 2023 | [Pose Estimation](perception/challenges/pose_estimation/README.md) | Not started |
 
-### Motion challenges
 
-Motion challenge directories will be added here as development begins.
 
-| Challenge | Directory | Status |
-|---|---|---|
-| No motion challenge added yet | — | Planned |
-
-A challenge may use a different:
-
-- Python version
-- Waymo Open Dataset package version
-- TensorFlow or PyTorch version
-- Docker image
-- Dependency list
-- Data format
-- Evaluation metric
-- Submission format
-
-For this reason, setup and execution commands belong in the challenge-specific README rather than the root README.
-
-## Standard challenge workflow
+### Standard challenge workflow
 
 Although implementation details may differ, each challenge should generally follow this workflow:
 
@@ -96,35 +67,3 @@ Although implementation details may differ, each challenge should generally foll
 8. Train or execute the solution.
 9. Evaluate the results.
 10. Generate the challenge submission.
-
-## Data storage
-
-Waymo dataset files are not committed to this repository.
-
-Large files such as the following should remain outside Git:
-
-- TFRecord files
-- Extracted images
-- Converted annotations
-- Model checkpoints
-- Training outputs
-- Evaluation outputs
-- Submission archives
-
-Each challenge README should document where its local data is expected and how it is mounted into Docker.
-
-## Current verified environment
-
-The 2D Detection environment has been verified with:
-
-- Linux x86-64 Docker
-- Python 3.10
-- TensorFlow 2.11
-- Waymo Open Dataset v1.6.1
-- CPU-only execution on Apple Silicon
-- Waymo perception utilities
-- Detection metrics
-- Segmentation formats
-- Motion formats
-- Occupancy-flow formats
-- Sim Agents formats
