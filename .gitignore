@@ -216,3 +216,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ============================================================
+# Waymo Open Dataset Challenges GitIgnore
+# ============================================================
+# Below are a set of ignored files and folders
+
+# ------------------------------------------------------------
+# Docker
+# ------------------------------------------------------------
+docker-compose.override.yml
+compose.override.yaml
+compose.override.yml
+.docker/
+
+# ------------------------------------------------------------
+# Waymo Open Dataset
+# ------------------------------------------------------------
+/data/
+*.tfrecord
+*.tfrecord.*
+*.tfrecords
+*.tfrecords.*
