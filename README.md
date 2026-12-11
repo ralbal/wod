@@ -7,7 +7,6 @@ A modular pipeline for developing, training, evaluating, and generating submissi
 
 ### 1. Clone the repository
 
-
 #### Command line
 
 ```bash
@@ -26,7 +25,6 @@ Docker Desktop must be open and the Docker engine must be running before buildin
 Choose a challenge from the tables below and open its README.
 
 Do not create one shared Python virtual environment at the repository root. Each challenge maintains its own isolated Docker environment and dependencies.
-
 
 
 ## Challenges
@@ -50,8 +48,6 @@ For this reason, setup and execution commands belong in the challenge-specific R
 | 2022 | [Occupancy and Flow Prediction](perception/challenges/occupancy_flow_prediction/README.md) | Not started |
 | 2023 | [2D Video Panoptic Segmentation](perception/challenges/segmentation_2d_video_panoptic/README.md) | Not started |
 | 2023 | [Pose Estimation](perception/challenges/pose_estimation/README.md) | Not started |
-
-
 
 ### Standard challenge workflow
 
