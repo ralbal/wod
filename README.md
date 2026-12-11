@@ -14,11 +14,17 @@ git clone https://github.com/ralbal/wod.git
 cd wod
 ```
 
-### 2. Install Docker Desktop
+### 2. Setup Docker, Build Docker Image (Do once)
 
 Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) if it is not already installed.
 
-Docker Desktop must be open and the Docker engine must be running before building or starting a challenge environment.
+Open Docker Desktop and the Docker engine must be running before building or starting a challenge environment.
+
+Do once in VSCode Terminal:
+
+```bash
+docker build --platform linux/amd64 -t waymo-base:1.6.1 .
+```
 
 ### 3. Select a challenge
 
