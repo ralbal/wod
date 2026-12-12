@@ -26,7 +26,11 @@ Do once in VSCode Terminal:
 docker build --platform linux/amd64 -t waymo-base:1.6.1 .
 ```
 
-### 3. Select a challenge
+### 3. Download Dataset
+
+Follow the instruction on the perception dataset execution file: [download_tfrecords.py](perception\common\data\download_tfrecords.py) 
+
+### 4. Select a challenge
 
 Choose a challenge from the tables below and open its README.
 
