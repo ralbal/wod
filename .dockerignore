@@ -1,0 +1,17 @@
+
+.git
+.venv
+venv
+__pycache__
+*.pyc
+.ipynb_checkpoints
+
+data/
+outputs/
+checkpoints/
+logs/
+
+*.tfrecord
+*.tfrecords
+
+.env
