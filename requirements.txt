@@ -1,0 +1,32 @@
+
+# Core TensorFlow and Waymo
+tensorflow==2.11.0
+waymo-open-dataset-tf-2-11-0==1.6.1
+
+# Numerical processing
+numpy==1.21.5
+pandas==1.5.3
+protobuf==3.19.6
+
+# Visualization
+matplotlib==3.6.1
+opencv-python-headless==4.7.0.72
+Pillow==9.2.0
+tqdm==4.66.5
+
+# Jupyter
+jupyterlab==4.2.5
+ipykernel==6.29.5
+ipywidgets==8.1.5
+httpx==0.27.2
+
+# General processing
+PyYAML==6.0.2
+requests==2.32.3
+
+# Google Cloud
+google-auth==2.16.2
+google-api-core==2.11.0
+google-cloud-core==2.3.2
+google-cloud-storage==2.7.0
+googleapis-common-protos==1.56.4
